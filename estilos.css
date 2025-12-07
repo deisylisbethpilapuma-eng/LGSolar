@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: white;
+    color: black;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background-image: url(IMAGENES/imagen1.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.contenido-hero {
+    max-width: 450px;
+}
+
+.hero h1 {
+    font-size: 3.8rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: white;
+    color: rgb(202, 146, 56);
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FORMULARIO */
+.formulario {
+    background-color: #0c1c2c;
+    padding: 60px;
+    
+}
+
+.formulario h2 {
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+
+/* CAMPOS EN LÍNEA */
+.fila {
+    display: flex;
+    gap: 0px;
+    margin-bottom: 20px;
+
+}
+
+.campo {
+    flex: 1;
+}
+
+.campo label {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.campo input {
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid white;
+    background-color: #0b1c29;
+    color: white;
+    outline: none;
+}
+
+
+
+
+/* CHECKBOX */
+.checkboxes {
+    display: flex;
+    gap: 40px;
+    margin: 20px 0 30px 0;
+    
+
+}
+
+.checkboxes label {
+    font-size: 15px;
+}
+
+input[type="checkbox"] {
+  accent-color: #e67300; 
+}
+
+
+
+/* BOTÓN */
+.boton {
+    text-align: right;
+
+}
+
+.boton button {
+    background-color: #c1663f;
+    border: none;
+    padding: 12px 40px;
+    font-size: 16px;
+    color: rgb(3, 3, 42);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boton button:hover {
+    background-color: #a85430;
+}
+
+/* RESULTADO */
+#resultado {
+    margin-top: 40px;
+    padding: 25px;
+    background: #10273c;
+    border-left: 4px solid #c1663f;
+    display: none;
+}
+
+
+/* ------- MODAL -------- */
+
+.modal-resumen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-contenido {
+    width: 420px;
+    background: #10273c;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #c1663f;
+    color: white;
+    animation: aparecer 0.3s ease;
+}
+
+.modal-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.cerrar-modal {
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.detalle-resumen p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+@keyframes aparecer {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+
+
+.producto-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}

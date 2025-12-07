@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LG Solar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">▣ <strong>LG Solar</strong>
+        <span>Mejora el medio ambiente</span>
+    </div>
+    <nav>
+        <a href="#">Por qué LG Solar</a>
+        <a href="#">Acerca de</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="contenido-hero">
+        <h1>Son tiempos <br>de cambio</h1>
+        <p>Genera y almacena tu propia energía. Empieza a ahorrar con energía limpia y ecológica.</p>
+        <a href="#" class="btn">Ver cómo</a>
+    </div>
+</section>
+
+<section class="formulario">
+
+    <h2>¡Obtén hoy un estimado sin compromiso!</h2>
+
+    <form id="miFormulario">
+        <div class="fila">
+            <div class="campo">
+                <label>Nombre *</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div class="campo">
+                <label>Apellido *</label>
+                <input type="text" id="apellido" required>
+            </div>
+
+            <div class="campo">
+                <label>Email *</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="campo">
+                <label>Teléfono *</label>
+                <input type="tel" id="telefono" required>
+            </div>
+
+            <div class="campo">
+                <label>Dirección</label>
+                <input type="text" id="direccion">
+            </div>
+        </div>
+
+        <div class="checkboxes">
+            <label><input type="checkbox" id="propietario"> Propietario</label>
+            <label><input type="checkbox" id="empresario"> Empresario</label>
+        </div>
+
+        <div class="boton">
+            <button type="submit">Enviar</button>
+        </div>
+    </form>
+
+</section>
+
+<!--  MODAL -->
+<div class="modal-resumen" id="modalResumen">
+    <div class="modal-contenido">
+        <div class="modal-titulo">
+            <h2>Resumen del Formulario</h2>
+            <button class="cerrar-modal" id="cerrarResumen">&times;</button>
+        </div>
+
+        <div class="detalle-resumen" id="detalleResumen"></div>
+    </div>
+</div>
+
+<script src="scripts.js"></script>
+
+</body>
+</html>
